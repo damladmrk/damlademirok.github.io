@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Damla</title>
+<meta name="description" content="Damla. Ceramics, photography and flowers grown from equations.">
+<meta property="og:title" content="Damla">
+<meta property="og:description" content="Ceramics, photography and flowers grown from equations.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@800&family=Hanken+Grotesk:wght@200;300;400&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#f3eef0;--bg:#000}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.55 "Hanken Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip;transition:background .6s,color .3s}
+a{color:inherit}button,input{font:inherit;color:inherit}
+h1,h2,p{margin:0;font-weight:400}
+button{background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+main{display:none;position:relative}main.on{display:block}
+nav{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;gap:clamp(18px,3vw,40px);padding:10px max(4vw,16px)}
+nav a{min-height:48px;display:flex;align-items:center;text-decoration:none}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+nav a:first-child{margin-right:auto}
+.dot{font-family:Doto,"Courier New",monospace;font-weight:800;letter-spacing:-.04em;line-height:.95}
+.note{font-size:14px;opacity:.75}
+canvas{display:block;max-width:100%}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav aria-label="Main menu"><a href="#home">home</a><a href="#ceramics">ceramics</a><a href="#photography">photography</a><a href="#about">about</a></nav>
+
+<style>
+#gl{position:fixed;inset:0;width:100%;height:100lvh;display:none;pointer-events:none}
+#v-giris.on~#gl,.evde #gl{display:block}
+#v-giris{z-index:1}
+.cicek{position:absolute;aspect-ratio:1;border-radius:50%;cursor:pointer}
+.ilk{position:relative;height:100svh;min-height:560px;overflow:clip}
+.bitki{position:absolute;inset:0 3vw 0 38vw}
+.bitki .a{width:min(66vh,40vw);left:40%;top:10%}
+.bitki .b{width:min(44vh,27vw);left:1%;top:43%}
+.bitki .c{width:min(38vh,23vw);left:74%;top:50%}
+.ad{position:absolute;left:max(4vw,16px);bottom:7vh;right:16px;pointer-events:none}
+.ad h1{font-size:clamp(72px,14vw,210px);pointer-events:auto;width:fit-content;max-width:100%;outline-offset:0;min-width:1ch;overflow-wrap:anywhere;text-shadow:0 0 24px #000}
+.ad p{margin-top:14px;font-size:clamp(20px,2vw,28px);line-height:1.2;text-shadow:0 0 8px #000}
+@media(max-width:760px){.bitki{inset:0 0 21vh}.bitki .a{width:86vw;left:12%;top:9%}.bitki .b{width:56vw;left:-9%;top:46%}.bitki .c{width:46vw;left:62%;top:52%}.ad{bottom:5vh}}
+</style>
+<main id="v-giris">
+<section class="ilk"><div class="bitki"><button class="cicek a" data-t="zambak" data-p=".5" data-y="-.42" aria-label="Close and reopen the lily"></button><button class="cicek b" data-t="zambak" data-p=".3" data-y="-.95" data-g=".5" aria-label="Close and reopen the second lily"></button><button class="cicek c" data-t="zambak" data-p="1.15" data-y=".5" data-g=".9" data-o=".1" aria-label="Open the bud"></button></div>
+<div class="ad"><h1 class="dot">damla</h1><p>welcome to my garden</p></div></section>
+
+<style>
+.hak{position:relative;display:grid;grid-template-columns:1fr minmax(0,560px) 1fr;min-height:max(120svh,960px);align-items:center;overflow:clip}
+.hak .yazi{grid-column:2;padding:0 16px;text-align:center}
+.hak h2{font-size:clamp(44px,7vw,104px)}
+.son a{font-size:clamp(40px,6.4vw,96px);font-weight:200;letter-spacing:-.03em;line-height:1.05}
+.hak p{font-size:clamp(19px,1.7vw,23px);line-height:1.5;margin-top:24px;text-wrap:pretty}
+.hak .m{width:min(30vw,440px);left:-3vw;top:12%}
+.hak .n{width:min(26vw,380px);right:1vw;top:6%}
+.hak .o{width:min(24vw,340px);right:2vw;bottom:14%}
+.hak .z{width:min(25vw,360px);left:2vw;bottom:15%}
+@media(max-width:760px){.hak{min-height:0;grid-template-columns:minmax(0,1fr);padding:108vw 0 118vw}.hak .yazi{grid-column:1}.hak .m{width:60vw;left:-6vw;top:14vw}.hak .n{width:50vw;right:-4vw;top:34vw}.hak .o{width:58vw;right:-6vw;bottom:44vw}.hak .z{width:58vw;left:-4vw;bottom:52vw}}
+</style>
+<section class="hak" id="hak"><button class="cicek m" data-t="manolya" data-p=".55" data-y=".5" aria-label="Close and reopen the magnolia"></button><button class="cicek n" data-t="cigdem" data-p="1" data-y="-.4" aria-label="Close and reopen the crocus"></button><button class="cicek o" data-t="yildiz" data-p=".35" data-y="-.4" aria-label="Close and reopen the dahlia"></button>
+<button class="cicek z" data-t="zambak" data-p=".45" data-y=".45" aria-label="Close and reopen the lily"></button><div class="yazi"><h2 class="dot">about me</h2><p>Hi, I'm Damla. Ever since I was a child, I've been someone who wanders around with pen and paper in hand. They are still among the tools I hold on to tightly.</p>
+<p>I study computer engineering and mathematics at university. I've been making ceramics for three years, and for nearly as long I've been working with analog and digital photography.</p>
+<p>My motto is that life should be a synthesis: what flows in from the outside flows back out in a form we have become part of. With that in mind, I try to let what is inside me flow.</p></div></section>
+
+<style>
+.den{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;align-items:center;min-height:100svh;padding:40px max(4vw,16px)}
+.den .yer{position:relative;height:min(78svh,700px)}
+.den .cicek{width:min(100%,64svh);left:50%;top:44%;transform:translate(-50%,-50%)}
+.den pre{font:300 clamp(20px,2.1vw,30px)/1.75 "Hanken Grotesk",Arial,sans-serif;margin:0 0 28px;white-space:pre-wrap}
+.den sup{font-size:.6em;line-height:0}
+.den b{color:#ff8fb8;font-weight:400}
+.den label{display:grid;font-size:20px;grid-template-columns:1.4em 1fr 3em;gap:12px;align-items:center;min-height:46px}
+.den input{width:100%;height:44px;accent-color:#ff5c98;cursor:pointer}
+.den output{text-align:right;font-variant-numeric:tabular-nums}
+.son{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;padding:14vh max(4vw,16px) 8vh}
+.son a{text-decoration:none}.son a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:12px}
+@media(max-width:760px){.den{grid-template-columns:minmax(0,1fr)}.den .yer{height:128vw}.den .cicek{top:36%}.den .cicek{width:86vw}}
+</style>
+<section class="den"><div class="yer"><button class="cicek" id="ozel" data-t="ozel" data-p=".45" data-y=".3" aria-label="Close and reopen your flower"></button></div>
+<div><pre aria-label="The equations of the flower">θ(u) = 0.25 + <b>κ</b> u<sup>1.7</sup>
+w(u) = 2.5 <b>ω</b> u<sup>0.55</sup> (1 − u)<sup>0.8</sup>
+φ(k) = 2π k / <b>n</b></pre>
+<label for="s1">κ <input id="s1" aria-label="curl" type="range" min="0" max="3" step=".05" value="2.1"><output id="o1"></output></label>
+<label for="s2">ω <input id="s2" aria-label="petal width" type="range" min=".06" max=".5" step=".01" value=".2"><output id="o2"></output></label>
+<label for="s0">n <input id="s0" aria-label="number of petals" type="range" min="3" max="16" step="1" value="7"><output id="o0"></output></label></div></section>
+<section class="son"><a href="#ceramics">ceramics</a><a href="#photography">photography</a></section>
+</main><canvas id="gl" aria-hidden="true"></canvas>
+
+<style>
+.gir{min-height:100svh;display:grid;gap:4vw;align-items:end;padding:96px max(4vw,16px) 6vh}
+.gir h1{font-size:clamp(52px,9.6vw,150px);line-height:.92;font-weight:200;letter-spacing:-.045em}
+.gir .not{max-width:44ch;margin-top:28px;font-size:clamp(18px,1.5vw,21px)}
+.bos{opacity:.62}
+#v-seramik .gir{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#v-seramik .gir img{display:block;justify-self:end;width:auto;height:auto;max-width:100%;max-height:84svh}
+#v-seramik{padding-bottom:4vh}
+#seriler{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,22px);padding:10vh max(4vw,16px) 0}
+#seriler a{text-decoration:none}
+#seriler div{aspect-ratio:2/3;overflow:hidden}
+#seriler img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+#seriler a:is(:hover,:focus-visible) img{transform:scale(1.035)}
+#seriler h2{font-size:clamp(34px,4.4vw,68px);font-weight:200;letter-spacing:-.035em;line-height:1.2;margin-top:10px}
+@media(max-width:760px){#v-seramik .gir{grid-template-columns:minmax(0,1fr);align-content:end}#v-seramik .gir img{max-height:none;width:100%;order:-1}#seriler{grid-template-columns:minmax(0,1fr);gap:32px}#seriler div{aspect-ratio:4/5}}
+</style>
+<main id="v-seramik"><section class="gir"><div><h1>ceramics</h1><p class="not">Writing about my own world in the third person feels at odds with all of this art. I make ceramics without any concrete concern. This is the rawest form, turned into concept, of whatever was passing through my soul at that moment, in the hope that everyone who looks finds a piece of themselves in it.</p></div><img src="img/0120.jpg" width="1133" height="1700" alt="A black ceramic orchid speckled with white, held up in front of evergreen branches"></section><div id="seriler"></div></main>
+
+<style>
+.oda{min-height:calc(100svh - 76px);display:flex;flex-direction:column;gap:18px;padding:80px 0 0}
+.oda>:is(p,.bas,#alb){padding:0 max(4vw,16px)}
+.oda>p{font-size:clamp(18px,1.5vw,21px)}
+#alb{display:flex;flex-wrap:wrap;gap:0 clamp(16px,3vw,40px)}
+#alb a{font-size:clamp(26px,4.2vw,56px);line-height:1.2;min-height:44px;opacity:.6;font-weight:200;letter-spacing:-.03em;text-decoration:none}
+#alb a.on{opacity:1;font-weight:300}
+#alb a:is(:hover,:focus-visible){opacity:1;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.bas{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.bas a{flex:none}
+.bas h1{font-size:clamp(38px,5.6vw,84px);line-height:1.05;font-weight:200;letter-spacing:-.04em}
+.bas a,.kum a{min-height:44px;display:flex;align-items:center;text-underline-offset:6px;text-decoration-thickness:1px;white-space:nowrap}
+.serit{flex:1;display:flex;gap:clamp(8px,1vw,14px);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;align-items:center}
+.serit img{flex:none;scroll-snap-align:center;width:min(86vw,60svh*var(--r));height:auto}
+#on .serit{gap:4vw}#on .serit img{cursor:pointer;width:min(86vw,54svh*var(--r))}
+#tum .serit{scroll-snap-type:none;padding:0 max(4vw,16px)}
+.kum{display:flex;align-items:center;gap:8px 20px;padding:0 max(4vw,16px)}
+.kum button{min-height:44px;min-width:44px;font-size:26px}
+.kum a{margin-left:auto}
+</style>
+<main id="v-fotograf"><h1 class="vh">photography</h1><section class="oda" id="on"><p>My attempts at making life more than the blink of an eye.</p><div id="alb"></div><div class="serit" tabindex="0" role="group" aria-label="A few photos from each album"></div>
+<div class="kum"><button aria-label="Previous photo">←</button><button aria-label="Next photo">→</button><a id="hepsi"></a></div></section></main>
+<main id="v-album"><section class="oda" id="tum"><div class="bas"><h1 id="albad"></h1><a id="geri"></a></div><div class="serit" tabindex="0" role="group" aria-label="All photos in this album"></div>
+<div class="kum"><button aria-label="Previous photo">←</button><button aria-label="Next photo">→</button><span id="say" aria-live="polite"></span></div></section></main>
+
+<style>
+footer{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:8px;min-height:76px;padding:12px 16px}
+footer a{width:44px;height:44px;display:grid;place-items:center}
+footer a:hover svg{transform:translateY(-2px)}
+footer svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+#posta:empty{display:none}
+</style>
+<footer><a href="https://www.instagram.com/damla.dmrk/" target="_blank" rel="noopener" aria-label="Instagram, damla.dmrk" title="damla.dmrk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8v.01" stroke-width="2"/></svg></a><a id="mail" href="mailto:damlademirok03@gmail.com" aria-label="Email, damlademirok03@gmail.com" title="damlademirok03@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 7 9-7"/></svg></a><span id="posta" class="note" aria-live="polite"></span></footer>
+
+<script>{
+const $=i=>document.getElementById(i),el=(t,p={})=>Object.assign(document.createElement(t),p);
+const az=matchMedia('(prefers-reduced-motion:reduce)').matches,T=Math.PI*2;
+const prog=(g,v,f)=>{const p=g.createProgram();for(const[t,s]of[[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){const h=g.createShader(t);g.shaderSource(h,'#version 300 es\nprecision highp float;\n'+s);g.compileShader(h);if(!g.getShaderParameter(h,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(h));g.attachShader(p,h)}
+  g.bindAttribLocation(p,0,'a');g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));const c={};return{p,u:n=>c[n]??=g.getUniformLocation(p,n)}};
+const EKRAN='in vec2 a;out vec2 q;void main(){q=a*.5+.5;gl_Position=vec4(a,0,1);}';
+const GUR=`float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float gn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*gn(p);p=mat2(1.6,1.2,-1.2,1.6)*p;a*=.5;}return s;}
+`;
+
+/* ================= ÇİÇEKLER =================
+   Bir taç yaprak iki sayıdan üretilir: u dipten uca, v kenardan kenara.
+   n: yaprak sayısı, W: genişlik, L: boy, k: kıvrılma, f: başlangıç açısı */
+const TUR={
+ zambak:{h:[[3,.23,1.02,1.95,Math.PI/3],[3,.31,1,1.75,0]],r:[[.42,.03,.16],[1,.3,.56],[1,.86,.92]],e:1,b:1},
+ manolya:{h:[[6,.4,.98,1.15,0],[3,.42,.8,.6,.5]],r:[[.2,.2,.3],[.72,.74,.86],[1,.97,.92]],e:.5},
+ cigdem:{h:[[3,.32,1,.42,Math.PI/3],[3,.32,.96,.3,0]],r:[[.13,.05,.42],[.5,.3,1],[.9,.84,1]],e:.6},
+ yildiz:{h:[[12,.13,1,1.5,0],[10,.13,.8,1.15,.2],[8,.12,.58,.8,.1],[5,.1,.36,.4,.3]],r:[[.34,.02,.02],[1,.2,.12],[1,.8,.62]],e:0},
+ ozel:{h:[[7,.2,1,2.1,0]],r:[[.42,.03,.16],[1,.3,.56],[1,.86,.92]],e:1}};
+const cic=[...document.querySelectorAll('.cicek')].map((d,i)=>({d,t:TUR[d.dataset.t],p:+d.dataset.p,y:+d.dataset.y,g:+(d.dataset.g||0),hedef:+(d.dataset.o||1),ac:0,boy:0,mp:0,my:0,s:i}));
+cic.forEach(c=>{const son=c.hedef;c.d.onclick=()=>{if(son<.5){c.hedef=c.hedef<.5?1:son;return}c.hedef=.03;clearTimeout(c.z);c.z=setTimeout(()=>c.hedef=son,1500);uyan()}});
+const fare={x:-999,y:-999,g:0};
+addEventListener('pointermove',e=>{fare.g=Math.min(1,fare.g+.12);fare.x=e.clientX;fare.y=e.clientY;uyan()},{passive:true});
+
+let ciz=null,evde=false,calisiyor=0;
+try{
+const cv=$('gl'),g=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!g)throw 0;
+const YAP=prog(g,`in vec2 a;uniform vec4 R;uniform vec2 K;uniform float O;uniform mat3 M;uniform vec3 C;uniform vec2 V;out vec3 N;out vec2 q;flat out float k;
+vec3 P(float u,float v,float f,float id){float r=.035,z=0.;float th=0.,dt=u/14.;
+ for(int i=0;i<14;i++){float s=(float(i)+.5)*dt;th=mix(.62-1.3*s,.25+K.x*pow(s,1.7),O);r+=sin(th)*dt;z+=cos(th)*dt;}
+ th=mix(.62-1.3*u,.25+K.x*pow(u,1.7),O);
+ float w=2.5*R.y*pow(u+.004,.55)*pow(max(0.,1.-u),.8)+.012;
+ float dz=w*v*v*mix(.95,.42,O)-w*.16*exp(-v*v*18.)+.05*O*v*v*sin(u*13.+id*2.4+v*1.7)*smoothstep(.2,.6,u);
+ vec3 er=vec3(cos(f),sin(f),0),et=vec3(-sin(f),cos(f),0);
+ return (er*r+vec3(0,0,z)+et*v*w+(-cos(th)*er+vec3(0,0,sin(th)))*dz)*R.z*(1.+.05*sin(id*5.3));}
+void main(){k=float(gl_InstanceID);float f=6.2831853*k/R.x+R.w+.06*sin(k*3.7);float u=a.x*.995,v=a.y;
+ vec3 p=P(u,v,f,k),du=P(min(u+.02,1.),v,f,k)-P(max(u-.02,0.),v,f,k),dv=P(u,v+.06,f,k)-P(u,v-.06,f,k);
+ N=M*normalize(cross(du,dv)+1e-6);q=a;p=M*p*C.z;p.xy*=1.+p.z*.0005;
+ gl_Position=vec4((C.x+p.x)/V.x*2.-1.,1.-(C.y-p.y)/V.y*2.,-p.z/2500.,1);}`,
+GUR+`in vec3 N;in vec2 q;flat in float k;uniform vec3 A,B,E;uniform float be,par;out vec4 o;void main(){
+ vec3 n=normalize(N);n*=n.z<0.?-1.:1.;float d=.5+.5*dot(n,normalize(vec3(-.55,.7,.5))),v=abs(q.y),u=q.x;
+ float dam=.5+.5*cos(q.y*21.+sin(u*7.)*1.2),ken=smoothstep(.74,.97,v)+smoothstep(.95,1.,u),rim=pow(1.-n.z,2.2);
+ vec3 c=mix(A,B,d*d)*(.2+.75*d*d)*(.62+.38*dam);
+ c+=E*(ken*.85+rim*.4+.75*exp(-u*u*16.)+.42*exp(-v*v*90.)*(1.-u));
+ c+=vec3(1)*pow(max(0.,dot(n,normalize(vec3(-.35,.5,.9)))),40.)*.5;
+ if(be>.5&&u>.14&&u<.6&&v<.62){vec2 h=vec2(u*17.,q.y*5.+k*7.);vec2 i=floor(h);if(h1(i)>.5&&length(fract(h)-.5)<.33)c*=.3;}
+ o=vec4(c*par,1);}`);
+const SER=prog(g,`in vec2 a;uniform vec3 p[4];uniform vec2 G;uniform vec2 V;out vec2 q;
+void main(){float t=a.x,s=1.-t;vec3 c=s*s*s*p[0]+3.*s*s*t*p[1]+3.*s*t*t*p[2]+t*t*t*p[3],d=3.*s*s*(p[1]-p[0])+6.*s*t*(p[2]-p[1])+3.*t*t*(p[3]-p[2]);
+ vec2 n=normalize(vec2(-d.y,d.x)+1e-5);float w=G.x*(G.y>.5?2.*pow(t+.01,.6)*pow(1.-t,.75)+.04:1.);c.xy+=n*w*a.y;q=a;
+ gl_Position=vec4(c.x/V.x*2.-1.,1.-c.y/V.y*2.,-c.z/2500.,1);}`,
+`in vec2 q;uniform vec3 A,E;uniform float boy;out vec4 o;void main(){if(q.x>boy)discard;float v=abs(q.y);
+ vec3 c=A*(.35+.65*(1.-v))*(.7+.3*cos(q.y*16.))+E*smoothstep(.6,1.,v)*.55+E*.3*exp(-v*v*60.);c+=E*smoothstep(boy-.09,boy,q.x)*step(boy,.995)*1.5;o=vec4(c,1);}`);
+const DUM=prog(g,EKRAN,GUR+`in vec2 q;uniform vec2 V,F;uniform float t,sc,fg;uniform vec3 D;out vec4 o;void main(){vec2 x=vec2(q.x*V.x,(1.-q.y)*V.y);
+ vec2 m=x-F;float e=exp(-dot(m,m)/26000.)*fg;x+=m*e*1.1;vec2 p=(x+vec2(0,sc*.75))/300.;
+ vec2 w=vec2(fb(p+vec2(0,t*.05)),fb(p+vec2(5.2,1.3-t*.04)));float f=fb(p*vec2(1.5,.8)+w*2.6+vec2(0,t*.06));
+ float r=1.-abs(f-.5)*13.;float s=max(0.,r)*.55*smoothstep(.38,.66,w.x)+smoothstep(.54,.8,f)*.4;o=vec4(D*s,1);}`);
+const BLR=prog(g,EKRAN,`in vec2 q;uniform sampler2D s;uniform vec2 d;out vec4 o;void main(){vec3 c=vec3(0);float w=0.;for(int i=-8;i<=8;i++){float k=exp(-float(i*i)/26.);c+=texture(s,q+d*float(i)).rgb*k;w+=k;}o=vec4(c/w,1);}`);
+const SON=prog(g,EKRAN,GUR+`in vec2 q;uniform sampler2D s,b;uniform vec2 V,F;uniform float cs,t,fg;out vec4 o;void main(){
+ vec2 x=vec2(q.x*V.x,(1.-q.y)*V.y),c=floor(x/cs),m=(c+.5)*cs-F;float e=exp(-dot(m,m)/5200.)*fg,z=floor(t*9.);
+ vec2 of=(vec2(h1(c+z),h1(c+z+31.7))-.5)*e*13.;vec2 r=(c+.5+floor(of+.5))*cs/V;r.y=1.-r.y;
+ vec3 k=texture(s,r).rgb,g=texture(b,q).rgb;float l=max(k.r,max(k.g,k.b));vec2 f=abs(fract(x/cs)-.5);
+ float bo=.13+.33*smoothstep(.03,.85,l),y=1.5/cs/2.;float M=smoothstep(bo+y,bo-y,max(f.x,f.y*1.15));
+ vec3 u=k*M*1.75+g*.62;
+ vec2 B=floor(c/23.),pc=c-B*23.-11.-floor((vec2(h1(B),h1(B+9.))-.5)*14.);float tw=pow(max(0.,sin(t*1.3+h1(B+3.)*40.)),6.)*step(.45,h1(B+5.))*smoothstep(.03,.16,max(g.r,max(g.g,g.b)));
+ float st=max(step(abs(pc.x),.1)*step(abs(pc.y),4.)*(1.-abs(pc.y)/5.),step(abs(pc.y),.1)*step(abs(pc.x),4.)*(1.-abs(pc.x)/5.));
+ u+=vec3(1,.93,.97)*st*tw*smoothstep(.44,.3,max(f.x,f.y))*1.3;
+ o=vec4(1.-exp(-u*1.35),1);}`);
+const ag=(n,m)=>{const v=[];for(let i=0;i<n;i++)for(let j=0;j<m;j++){const p=(a,b)=>v.push(a/n,b/m*2-1);p(i,j);p(i+1,j);p(i,j+1);p(i,j+1);p(i+1,j);p(i+1,j+1)}const b=g.createBuffer(),o=g.createVertexArray();g.bindVertexArray(o);g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,new Float32Array(v),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);return{o,n:v.length/2}};
+const yap=ag(26,12),ser=ag(26,1),tam=(()=>{const o=g.createVertexArray();g.bindVertexArray(o);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);return o})();
+const hed=(der)=>({t:g.createTexture(),f:g.createFramebuffer(),d:der&&g.createRenderbuffer(),
+  boy(w,h){this.w=w;this.h=h;g.bindTexture(g.TEXTURE_2D,this.t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA8,w,h,0,g.RGBA,g.UNSIGNED_BYTE,null);for(const[k,v]of[[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,k,v);
+    g.bindFramebuffer(g.FRAMEBUFFER,this.f);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,this.t,0);if(this.d){g.bindRenderbuffer(g.RENDERBUFFER,this.d);g.renderbufferStorage(g.RENDERBUFFER,g.DEPTH_COMPONENT16,w,h);g.framebufferRenderbuffer(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.RENDERBUFFER,this.d)}}});
+const sah=hed(1),b1=hed(),b2=hed();let W=0,H=0,cs=4;
+function olc(){const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(devicePixelRatio||1,2);if(w===W&&h===H||!w)return;W=w;H=h;cs=w<760?3:4;cv.width=w*d;cv.height=h*d;sah.boy(Math.ceil(w/cs)*2,Math.ceil(h/cs)*2);b1.boy(sah.w>>2,sah.h>>2);b2.boy(sah.w>>2,sah.h>>2)}
+const ucgen=()=>{g.bindVertexArray(tam);g.drawArrays(g.TRIANGLES,0,3)};
+function serit(p,w,pr,A,E,boy=1){g.uniform3fv(SER.u('p[0]'),p.flat());g.uniform2f(SER.u('G'),w,pr);g.uniform3fv(SER.u('A'),A);g.uniform3fv(SER.u('E'),E);g.uniform1f(SER.u('boy'),boy);g.drawArrays(g.TRIANGLES,0,ser.n)}
+ciz=(ms,dt)=>{olc();if(!W)return;const t=ms/1000;g.enable(g.DEPTH_TEST);g.bindFramebuffer(g.FRAMEBUFFER,sah.f);g.viewport(0,0,sah.w,sah.h);g.clear(g.DEPTH_BUFFER_BIT);
+  g.disable(g.DEPTH_TEST);g.useProgram(DUM.p);g.uniform2f(DUM.u('V'),W,H);g.uniform2f(DUM.u('F'),fare.x,fare.y);g.uniform1f(DUM.u('t'),t);g.uniform1f(DUM.u('sc'),scrollY);g.uniform1f(DUM.u('fg'),fare.g);
+  const ko=Math.max(.22,1-scrollY/H*.8);g.uniform3f(DUM.u('D'),.8*ko,.2*ko,.42*ko);ucgen();g.enable(g.DEPTH_TEST);
+  for(const c of cic){const r=c.d.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,S=r.width*.47;if(cy<-S*1.4||cy>H+S*.7){continue}
+    c.boy=az?1:Math.min(1,c.boy+dt/(1.5+c.g));if(c.boy>.86)c.ac+=((az&&c.hedef<.05?.03:c.hedef)-c.ac)*(1-Math.exp(-dt*1.7));if(az)c.ac=c.hedef;
+    const ux=Math.max(-1,Math.min(1,(fare.x-cx)/W)),uy=Math.max(-1,Math.min(1,(fare.y-cy)/H)),v=fare.x>-900;c.my+=((v?ux*.55:0)-c.my)*.06;c.mp+=((v?-uy*.45:0)-c.mp)*.06;
+    const sal=az?0:1,P=c.p+c.mp+.04*sal*Math.sin(t*.7+c.s),Y=c.y+c.my+.06*sal*Math.sin(t*.5+c.s*2),D=.1*sal*Math.sin(t*.31+c.s),
+     sp=Math.sin(P),cp=Math.cos(P),sy=Math.sin(Y),cy_=Math.cos(Y),sd=Math.sin(D),cd=Math.cos(D);
+    const m=(x,y,z)=>{[x,y]=[x*cd-y*sd,x*sd+y*cd];[y,z]=[y*cp+z*sp,-y*sp+z*cp];[x,z]=[x*cy_+z*sy,-x*sy+z*cy_];return[x,y,z]};
+    const px=(x,y,z)=>{const q=m(x,y,z);const k=1+q[2]*S*.0005;return[cx+q[0]*S*k,cy-q[1]*S*k,q[2]*S]},ek=m(0,0,1),b=c.d.closest('.bitki')?.getBoundingClientRect();
+    /* sap ve yapraklar: alttan yukarı yanar */
+    g.useProgram(SER.p);g.uniform2f(SER.u('V'),W,H);g.bindVertexArray(ser.o);
+    const y0=b?b.bottom+20:r.bottom+S*.75,x0=b?b.left+b.width*.5:cx-ek[0]*S*.3,Z=-S*.9,y3=[cx,cy,-S*.12],bo=y0-cy;
+    const s=[[x0,y0,Z],[x0,y0-bo*.45,Z],[cx-ek[0]*S*.95,cy+ek[1]*S*.95+S*.12,Z*.7],y3],YA=[.1,.42,.2],YE=[.62,1,.7],bz=t=>s[0].map((_,i)=>(1-t)**3*s[0][i]+3*(1-t)**2*t*s[1][i]+3*(1-t)*t*t*s[2][i]+t**3*s[3][i]);
+    serit(s,S*.034,0,YA,YE,c.boy);
+    [[.16,-1,.95],[.3,1,.85],[.46,-1,.6]].slice(0,b?3:2).forEach(([q,yn,L],i)=>{const o=bz(q),lb=Math.max(0,Math.min(1,(c.boy-q)*2.2)),yy=yn*(c.s%2?-1:1),sa=Math.sin(t*.6+i+c.s)*sal*S*.03;if(lb>0)serit([o,[o[0]+yy*S*.28*L,o[1]-S*.34*L,Z*.8],[o[0]+yy*S*.62*L+sa,o[1]-S*.6*L,Z*.75],[o[0]+yy*S*1.02*L+sa,o[1]-S*.52*L,Z*.7]],S*.085*L,1,YA,YE,lb)});
+    if(c.boy<.82)continue;
+    const bu=Math.min(1,(c.boy-.82)/.18);
+    g.useProgram(YAP.p);g.bindVertexArray(yap.o);const k=[m(1,0,0),m(0,1,0),ek].flat();g.uniformMatrix3fv(YAP.u('M'),false,k);g.uniform3f(YAP.u('C'),cx,cy,S*(.35+.65*bu)*(.72+.28*c.ac));g.uniform2f(YAP.u('V'),W,H);g.uniform1f(YAP.u('O'),c.ac);g.uniform1f(YAP.u('be'),c.t.b||0);g.uniform1f(YAP.u('par'),.3+.7*bu);
+    g.uniform3fv(YAP.u('A'),c.t.r[0]);g.uniform3fv(YAP.u('B'),c.t.r[1]);g.uniform3fv(YAP.u('E'),c.t.r[2]);
+    for(const h of c.t.h){g.uniform4f(YAP.u('R'),h[0],h[1],h[2],h[4]);g.uniform2f(YAP.u('K'),h[3],0);g.drawArraysInstanced(g.TRIANGLES,0,yap.n,h[0])}
+    if(c.t.e&&c.ac>.25){g.useProgram(SER.p);g.bindVertexArray(ser.o);const L=c.t.e,o=Math.min(1,(c.ac-.25)*1.6);
+      for(let i=0;i<7;i++){const f=i*T/6+.3,a=i<6?.42*o:.06,q=(l,e)=>px(Math.cos(f)*Math.sin(a*e)*l*L,Math.sin(f)*Math.sin(a*e)*l*L,Math.cos(a*e)*l*L),bi=i<6?.74:.92,u=q(bi*(.5+.5*o),1.25);
+        serit([q(.05,1),q(.3,.7),q(.55,.9),u],S*.013+cs*.3,0,[.75,.8,.55],[1,1,.85]);
+        const dx=Math.cos(f+1.2)*S*.055,dy=Math.sin(f+1.2)*S*.055,z=u[2]+6;serit([[u[0]-dx,u[1]-dy,z],[u[0]-dx*.3,u[1]-dy*.3-2,z],[u[0]+dx*.3,u[1]+dy*.3-2,z],[u[0]+dx,u[1]+dy,z]],S*(i<6?.026:.034),1,i<6?[.85,.28,.03]:[.9,.75,.8],i<6?[1,.55,.15]:[1,.9,.95])}}
+  }
+  g.disable(g.DEPTH_TEST);g.activeTexture(g.TEXTURE0);g.useProgram(BLR.p);g.uniform1i(BLR.u('s'),0);
+  for(const[a,b,x,y]of[[sah,b1,1,0],[b1,b2,0,1]]){g.bindFramebuffer(g.FRAMEBUFFER,b.f);g.viewport(0,0,b.w,b.h);g.bindTexture(g.TEXTURE_2D,a.t);g.uniform2f(BLR.u('d'),x/b.w,y/b.h);ucgen()}
+  g.bindFramebuffer(g.FRAMEBUFFER,null);g.viewport(0,0,cv.width,cv.height);g.useProgram(SON.p);g.bindTexture(g.TEXTURE_2D,sah.t);g.activeTexture(g.TEXTURE1);g.bindTexture(g.TEXTURE_2D,b2.t);g.uniform1i(SON.u('s'),0);g.uniform1i(SON.u('b'),1);
+  g.uniform2f(SON.u('V'),W,H);g.uniform2f(SON.u('F'),fare.x,fare.y);g.uniform1f(SON.u('fg'),az?0:fare.g);g.uniform1f(SON.u('t'),t);g.uniform1f(SON.u('cs'),cs);ucgen();fare.g*=Math.exp(-dt*1.1)};
+}catch(e){console.warn('The flowers need WebGL2',e)}
+let onc=0;function tur(ms){calisiyor=0;const dt=Math.min(.05,(ms-onc)/1000||.016);onc=ms;if(!evde||!ciz)return;ciz(ms,dt);if(!az)uyan()}
+function uyan(){if(!calisiyor&&evde)calisiyor=requestAnimationFrame(tur)}
+addEventListener('scroll',uyan,{passive:true});addEventListener('resize',uyan);
+const ay=()=>{const v=[0,1,2].map(i=>+$('s'+i).value),h=TUR.ozel.h[0];h[0]=v[0];h[3]=v[1];h[1]=v[2];v.forEach((x,i)=>{const y=i?x.toFixed(2):x;$('o'+i).textContent=y});uyan()};
+[0,1,2].forEach(i=>$('s'+i).oninput=ay);ay();
+
+/* ================= ALBÜMLER =================
+   f: [dosya, en, boy, sayfa rengi, yazı rengi, açıklama]. Renkler fotoğrafın kendisinden ölçüldü.
+   Fotoğraf albümlerinin ilk ON karesi photography sayfasında önizleme olarak durur. */
+const ALB=[
+{"id":"femme","ad":"femme","ust":"ceramics","kapak":"9259","yer":"50%","f":[["0370",1238,825,"#da9e70","#0b0b0b","Two porcelain oyster shells holding pearls"],["0358",659,990,"#c29e7b","#0b0b0b","Two porcelain oyster shells holding pearls"],["0097",659,990,"#e6c7bb","#0b0b0b","Black ceramic orchid speckled with white"],["0120",1134,1700,"#dcb9a2","#0b0b0b","Black ceramic orchid speckled with white"],["0378",659,990,"#ba643f","#0b0b0b","Glazed ceramic torso with a wound opened by fingers"],["0407",659,990,"#ca7d48","#0b0b0b","Glazed ceramic torso with a wound opened by fingers"],["9185",659,990,"#83755c","#0b0b0b","Dark metallic vessel with folded lips and a looped handle"],["9236",660,880,"#ddac8a","#0b0b0b","Dark metallic vessel with folded lips and a looped handle"],["9132",659,990,"#e9bb9f","#0b0b0b","Dark metallic vessel with folded lips and a looped handle"],["9241",660,880,"#ad6f44","#0b0b0b","Dark oval form with folds and a row of spines"],["9164",659,990,"#5e1c0e","#ffffff","Dark oval form with folds and a row of spines"],["9204",659,990,"#5f1a0d","#ffffff","Dark oval relief framed by a twisted rope"],["9259",660,880,"#dda684","#0b0b0b","Dark oval relief framed by a twisted rope"],["9261",660,880,"#eec1a1","#0b0b0b","Dark oval relief framed by a twisted rope"],["9197",659,990,"#cd3d12","#ffffff","Dark oval relief framed by a twisted rope"]]},
+{"id":"masks","ad":"masks","ust":"ceramics","kapak":"9227","yer":"50%","f":[["6040",659,990,"#d8a990","#0b0b0b","Turquoise mask with scaled skin and snakes for hair"],["0012",659,990,"#b79f95","#0b0b0b","Skull mask in burnt silver with words pressed into the mouth"],["9043",659,990,"#9a5d3c","#ffffff","White mask with red eyes and nose, edged with pearls"],["9052",659,990,"#7f4c33","#ffffff","White mask with red eyes and nose, edged with pearls"],["9059",659,990,"#0b9aa4","#0b0b0b","White mask with red eyes and nose, edged with pearls"],["5838",659,990,"#8e7a66","#0b0b0b","Black mask with ceramic flowers above the eyes"],["2485",659,990,"#616f71","#ffffff","Black mask with ceramic flowers above the eyes"],["9283",659,990,"#e2b5a2","#0b0b0b","White mask pinned with a net of red thread"],["0021",659,990,"#e5b5af","#0b0b0b","White mask pinned with a net of red thread"],["6142",659,990,"#dd4434","#0b0b0b","Red horned mask with gold chains"],["6115",659,990,"#c53322","#ffffff","Red horned mask with gold chains"],["9227",660,880,"#a37253","#0b0b0b","Mask covered in broken mirror"],["9123",659,990,"#e09a6e","#0b0b0b","Mask covered in broken mirror"],["5950",659,990,"#716b57","#ffffff","White half mask with blue patterned pieces and gold seams"],["5975",659,990,"#8e7461","#0b0b0b","White half mask with blue patterned pieces and gold seams"],["0042",659,990,"#d4704e","#0b0b0b","White mask painted with red scrolls"],["9279",659,990,"#e16743","#0b0b0b","White mask painted with red scrolls"],["8336",659,990,"#964b41","#ffffff","Bronze-black mask with raised ornament"],["8348",659,990,"#aa846b","#0b0b0b","Bronze-black mask with raised ornament"],["9152",659,990,"#b13421","#ffffff","Grey mask with pearls, chains and red tassels"]]},
+{"id":"vases","ad":"vases","ust":"ceramics","kapak":"0543","yer":"21%","f":[["0420",659,990,"#ba9466","#0b0b0b","Pale marbled vase with gold-filled cracks"],["4247",659,990,"#7c573f","#ffffff","Pale marbled vase with gold-filled cracks"],["0582",659,990,"#b9b9b9","#0b0b0b","White vessel covered in handwriting around a dark hollow"],["0543",1238,825,"#c3c3c3","#0b0b0b","White vessel covered in handwriting around a dark hollow"],["4246",659,990,"#cbcbcb","#0b0b0b","White vessel covered in handwriting around a dark hollow"]]},
+{"id":"still-life","ad":"still life","ust":"photography","f":[["2878",1238,825,"#075f61","#ffffff","still life, photo 1"],["4051",659,990,"#f0b00d","#0b0b0b","still life, photo 2"],["0029",659,990,"#ba5046","#ffffff","still life, photo 3"],["9551",659,990,"#d69550","#0b0b0b","still life, photo 4"],["4019",659,990,"#caae7a","#0b0b0b","still life, photo 5"],["4034",659,990,"#822428","#ffffff","still life, photo 6"],["4768",659,990,"#c72153","#ffffff","still life, photo 7"],["2854",1238,825,"#adb7c1","#0b0b0b","still life, photo 8"],["0027",1078,718,"#ca433a","#ffffff","still life, photo 9"],["0035",1078,718,"#c37f58","#0b0b0b","still life, photo 10"],["0821",531,798,"#e8864f","#0b0b0b","still life, photo 11"],["2784",1078,718,"#675643","#ffffff","still life, photo 12"],["2792",1078,718,"#736964","#ffffff","still life, photo 13"],["2826",531,798,"#7f6156","#ffffff","still life, photo 14"],["2862",531,798,"#163d51","#ffffff","still life, photo 15"],["2888",1078,718,"#c1a89b","#0b0b0b","still life, photo 16"],["2889",1078,718,"#275f46","#ffffff","still life, photo 17"],["4023",1078,718,"#a97837","#0b0b0b","still life, photo 18"],["4624",531,798,"#be762d","#0b0b0b","still life, photo 19"],["4645",1078,718,"#8c512c","#ffffff","still life, photo 20"],["4653",531,798,"#9c2e36","#ffffff","still life, photo 21"],["4672",531,798,"#ab855d","#0b0b0b","still life, photo 22"],["4771",1078,718,"#b27668","#0b0b0b","still life, photo 23"],["8759",531,798,"#daa104","#0b0b0b","still life, photo 24"],["9552",531,798,"#bc9b44","#0b0b0b","still life, photo 25"]]},
+{"id":"concerts-events","ad":"concerts & events","ust":"photography","f":[["1296",659,990,"#9e2011","#ffffff","concerts & events, photo 1"],["5281",1238,825,"#7751c6","#ffffff","concerts & events, photo 2"],["9790",659,990,"#025d36","#ffffff","concerts & events, photo 3"],["5536",659,990,"#f67f0b","#0b0b0b","concerts & events, photo 4"],["9804",659,990,"#262bd6","#ffffff","concerts & events, photo 5"],["5363",1238,825,"#d8532b","#0b0b0b","concerts & events, photo 6"],["0979",1238,825,"#f50f45","#0b0b0b","concerts & events, photo 7"],["5461",659,990,"#69beb2","#0b0b0b","concerts & events, photo 8"],["8475",659,990,"#f75503","#0b0b0b","concerts & events, photo 9"],["5235",1238,825,"#bc9b6a","#0b0b0b","concerts & events, photo 10"],["2271",531,798,"#42592c","#ffffff","concerts & events, photo 11"],["2322",531,798,"#1083a7","#0b0b0b","concerts & events, photo 12"],["2348",531,798,"#a42c45","#ffffff","concerts & events, photo 13"],["2391",531,798,"#857243","#ffffff","concerts & events, photo 14"],["2506",531,798,"#496b3f","#ffffff","concerts & events, photo 15"],["2544",531,798,"#8a9b4c","#0b0b0b","concerts & events, photo 16"],["2602",531,798,"#44632d","#ffffff","concerts & events, photo 17"],["1324",1078,718,"#b17b5e","#0b0b0b","concerts & events, photo 18"],["1359",1078,718,"#e5e5e5","#0b0b0b","concerts & events, photo 19"],["5138",1078,718,"#5f4e3e","#ffffff","concerts & events, photo 20"],["5261",1078,718,"#866ba6","#0b0b0b","concerts & events, photo 21"],["5266",1078,718,"#cbcbcb","#0b0b0b","concerts & events, photo 22"],["5280",1078,718,"#827a64","#0b0b0b","concerts & events, photo 23"],["5285",1078,718,"#9d967d","#0b0b0b","concerts & events, photo 24"],["5369",1078,718,"#bb516a","#ffffff","concerts & events, photo 25"],["5372",1078,718,"#6591b0","#0b0b0b","concerts & events, photo 26"],["5393",1078,718,"#f4a35e","#0b0b0b","concerts & events, photo 27"],["5399",1078,718,"#c5512b","#ffffff","concerts & events, photo 28"],["5463",531,798,"#a3786a","#0b0b0b","concerts & events, photo 29"],["5564",1078,718,"#ad9b74","#0b0b0b","concerts & events, photo 30"],["5608",1078,718,"#c22847","#ffffff","concerts & events, photo 31"],["5615",1078,718,"#0daed6","#0b0b0b","concerts & events, photo 32"],["5673",1078,718,"#e14e3d","#0b0b0b","concerts & events, photo 33"],["5773",1078,718,"#ba4b55","#ffffff","concerts & events, photo 34"],["8429",1078,718,"#dcc6b8","#0b0b0b","concerts & events, photo 35"],["8528",1078,718,"#807675","#0b0b0b","concerts & events, photo 36"],["8651",531,798,"#e75542","#0b0b0b","concerts & events, photo 37"],["8652",531,798,"#ed5937","#0b0b0b","concerts & events, photo 38"],["8676",531,798,"#857a7a","#0b0b0b","concerts & events, photo 39"],["3790",532,710,"#919629","#0b0b0b","concerts & events, photo 40"],["9415",531,798,"#94151c","#ffffff","concerts & events, photo 41"]]},
+{"id":"analogue","ad":"analogue","ust":"photography","f":[["2755",660,987,"#22809c","#0b0b0b","analogue, photo 1"],["9037",659,990,"#eb6c63","#0b0b0b","analogue, photo 2"],["5537",660,987,"#ef4620","#0b0b0b","analogue, photo 3"],["6202",1075,718,"#95c5d6","#0b0b0b","analogue, photo 4"],["8542",660,987,"#a36e56","#0b0b0b","analogue, photo 5"],["8188",1500,1000,"#756660","#ffffff","analogue, photo 6"],["9022",659,990,"#d79848","#0b0b0b","analogue, photo 7"],["8071",660,880,"#d78532","#0b0b0b","analogue, photo 8"],["8556",660,987,"#ad773d","#0b0b0b","analogue, photo 9"],["3484",1235,826,"#9e3319","#ffffff","analogue, photo 10"],["2046",1235,826,"#afa360","#0b0b0b","analogue, photo 11"],["9729",531,798,"#734025","#ffffff","analogue, photo 12"],["9786",531,798,"#966353","#ffffff","analogue, photo 13"],["9811",1078,718,"#b38f69","#0b0b0b","analogue, photo 14"],["9826",1078,718,"#c28046","#0b0b0b","analogue, photo 15"],["9834",531,798,"#f4ad83","#0b0b0b","analogue, photo 16"],["0220",1075,718,"#e3ad86","#0b0b0b","analogue, photo 17"],["0232",1075,718,"#b86956","#0b0b0b","analogue, photo 18"],["0394",532,796,"#d19760","#0b0b0b","analogue, photo 19"],["0450",532,796,"#c15f35","#0b0b0b","analogue, photo 20"],["a0454",532,796,"#bb6f32","#0b0b0b","analogue, photo 21"],["2044",1074,718,"#717643","#ffffff","analogue, photo 22"],["2071",532,796,"#d3be57","#0b0b0b","analogue, photo 23"],["2737",532,796,"#7ec4e3","#0b0b0b","analogue, photo 24"],["2758",1074,718,"#ebcb47","#0b0b0b","analogue, photo 25"],["3485",1075,718,"#a47240","#0b0b0b","analogue, photo 26"],["3827",532,796,"#d2746e","#0b0b0b","analogue, photo 27"],["3828",532,796,"#3f85a4","#0b0b0b","analogue, photo 28"],["3842",1075,718,"#6f4e31","#ffffff","analogue, photo 29"],["4518",531,798,"#c0995f","#0b0b0b","analogue, photo 30"],["5263",532,796,"#deb571","#0b0b0b","analogue, photo 31"],["5271",532,796,"#0b4b84","#ffffff","analogue, photo 32"],["5282",1075,718,"#a5998d","#0b0b0b","analogue, photo 33"],["5584",532,796,"#7da5b4","#0b0b0b","analogue, photo 34"],["5594",532,796,"#6b4038","#ffffff","analogue, photo 35"],["5602",532,796,"#90806c","#0b0b0b","analogue, photo 36"],["5606",532,796,"#c1b1a6","#0b0b0b","analogue, photo 37"],["6003",478,798,"#af7756","#0b0b0b","analogue, photo 38"],["6027",532,796,"#8c745a","#0b0b0b","analogue, photo 39"],["6039",532,796,"#ceb180","#0b0b0b","analogue, photo 40"],["6199",532,796,"#9ea8af","#0b0b0b","analogue, photo 41"],["6201",532,796,"#9b8a83","#0b0b0b","analogue, photo 42"],["6361",532,796,"#76736c","#ffffff","analogue, photo 43"],["6800",532,796,"#b54327","#ffffff","analogue, photo 44"],["6811",532,796,"#debe9a","#0b0b0b","analogue, photo 45"],["6823",532,796,"#c29d68","#0b0b0b","analogue, photo 46"],["6826",1075,718,"#82a6bd","#0b0b0b","analogue, photo 47"],["7145",532,789,"#596f74","#ffffff","analogue, photo 48"],["7152",532,789,"#baae90","#0b0b0b","analogue, photo 49"],["7160",1064,718,"#a09b94","#0b0b0b","analogue, photo 50"],["7283",532,796,"#49597a","#ffffff","analogue, photo 51"],["7291",532,796,"#b04807","#ffffff","analogue, photo 52"],["8184",531,798,"#b2b9c8","#0b0b0b","analogue, photo 53"],["8524",532,796,"#73a9bd","#0b0b0b","analogue, photo 54"],["9004",531,798,"#989f4b","#0b0b0b","analogue, photo 55"]]},
+{"id":"dance","ad":"dance","ust":"photography","f":[["0602",659,990,"#e9ce6a","#0b0b0b","dance, photo 1"],["0454",1238,825,"#d7ae2e","#0b0b0b","dance, photo 2"],["0713",659,990,"#a15066","#ffffff","dance, photo 3"],["1343",659,990,"#b03101","#ffffff","dance, photo 4"],["0132",1238,825,"#ed9d61","#0b0b0b","dance, photo 5"],["0423",659,990,"#f13c24","#0b0b0b","dance, photo 6"],["0906",1238,825,"#0979d1","#0b0b0b","dance, photo 7"],["0913",1238,825,"#8d864d","#0b0b0b","dance, photo 8"],["0851",659,990,"#0e43b0","#ffffff","dance, photo 9"],["1440",659,990,"#e67b3d","#0b0b0b","dance, photo 10"],["0128",1078,718,"#c0c0c0","#0b0b0b","dance, photo 11"],["0154",531,798,"#6b6a79","#ffffff","dance, photo 12"],["0181",531,798,"#035fc3","#ffffff","dance, photo 13"],["0338",531,798,"#bbbbbb","#0b0b0b","dance, photo 14"],["0396",1078,718,"#d6433f","#0b0b0b","dance, photo 15"],["0397",1078,718,"#43617a","#ffffff","dance, photo 16"],["0399",1078,718,"#914237","#ffffff","dance, photo 17"],["0503",531,798,"#79792b","#ffffff","dance, photo 18"],["0634",531,798,"#a35c1f","#ffffff","dance, photo 19"],["0644",718,718,"#ab764a","#0b0b0b","dance, photo 20"],["0763",1078,718,"#bd6543","#0b0b0b","dance, photo 21"],["0793",1078,718,"#b96619","#0b0b0b","dance, photo 22"],["1035",1078,718,"#efa278","#0b0b0b","dance, photo 23"],["1339",531,798,"#524843","#ffffff","dance, photo 24"],["1426",531,798,"#aca096","#0b0b0b","dance, photo 25"],["1433",531,798,"#916c5b","#ffffff","dance, photo 26"],["1435",531,798,"#735747","#ffffff","dance, photo 27"],["2258",531,798,"#4d3022","#ffffff","dance, photo 28"],["2276",531,798,"#a78283","#0b0b0b","dance, photo 29"],["2284",531,798,"#794c3b","#ffffff","dance, photo 30"],["2503",531,798,"#c18f7a","#0b0b0b","dance, photo 31"]]}];
+const ON=4,foto=ALB.filter(a=>a.ust==='photography'),kay=az?'auto':'smooth';
+const boya=(b,i)=>{document.body.style.setProperty('--bg',b);document.body.style.setProperty('--ink',i)};
+const img=f=>`<img src="img/${f[0]}.jpg" width="${f[1]}" height="${f[2]}" style="--r:${(f[1]/f[2]).toFixed(4)}" alt="${f[5].replace('&','&amp;')}" loading="lazy">`;
+/* yatay kayan şerit: ortadaki kareyi bulur ve haber verir */
+function serit(kok,bak,kenar){
+  const s=kok.querySelector('.serit'),[g,i]=kok.querySelectorAll('.kum button');let n=-1;
+  const orta=()=>{if(kenar)return;const y=f=>Math.max(16,(s.clientWidth-f.offsetWidth)/2)+'px';if(s.firstChild&&s.clientWidth){s.style.paddingLeft=y(s.firstChild);s.style.paddingRight=y(s.lastChild)}};
+  const olc=()=>{if(!s.clientWidth)return;const C=s.clientWidth,S=s.scrollWidth,M=S-C,x=s.scrollLeft,o=!kenar?x+C/2:M<C?(M>0?x*S/M:0):x<C/2?2*x:x>M-C/2?S-2*(M-x):x+C/2;let e=0,m=1e9;[...s.children].forEach((f,j)=>{const d=Math.abs(f.offsetLeft-s.offsetLeft+f.offsetWidth/2-o);if(d<m){m=d;e=j}});if(e!==n)bak(n=e)};
+  const git=(k,b=kay)=>{const f=s.children[Math.max(0,Math.min(s.children.length-1,k))];if(!f)return;const c=f.offsetLeft-s.offsetLeft+f.offsetWidth/2,C=s.clientWidth,S=s.scrollWidth,M=S-C;s.scrollTo({left:!kenar?c-C/2:k<=0?0:k>=s.children.length-1?M:M<C?c*M/S:c<C?c/2:c>S-C?M-(S-c)/2:c-C/2,behavior:b})};
+  s.onscroll=olc;addEventListener('resize',()=>{const k=n;orta();if(s.clientWidth&&k>=0)git(k,'auto')});g.onclick=()=>git(n-1);i.onclick=()=>git(n+1);
+  s.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();git(n+d)}};
+  return{s,kur(L){s.innerHTML=L.map(img).join('');n=-1},ac(k=0){orta();git(k,'auto');n=-1;olc()}}}
+$('seriler').innerHTML=ALB.filter(a=>a.kapak).map(a=>`<a href="#${a.id}"><div><img src="img/${a.kapak}.jpg" alt="" style="object-position:${a.yer} 50%"></div><h2>${a.ad}</h2></a>`).join('');
+foto.forEach(a=>$('alb').append(el('a',{href:'#'+a.id,textContent:a.ad})));
+const onL=foto.flatMap(a=>a.f.slice(0,ON).map(f=>[a,f]));
+const on=serit($('on'),n=>{const[a,f]=onL[n];boya(f[3],f[4]);[...$('alb').children].forEach((b,j)=>b.classList.toggle('on',foto[j]===a));$('hepsi').href='#'+a.id;$('hepsi').textContent=`all ${a.f.length} photos`});
+on.kur(onL.map(x=>x[1]));
+on.s.onclick=e=>{const k=[...on.s.children].indexOf(e.target);if(k>=0){bas=k%ON;location.hash=onL[k][0].id}};
+let acik=null,bas=0,onYer=0;
+const tum=serit($('tum'),n=>{const f=acik.f[n];if(acik.kapak)boya('#b4b4b1','#101010');else boya(f[3],f[4]);$('say').textContent=`${n+1} / ${acik.f.length}`},true);
+$('mail').onclick=()=>{$('posta').textContent='damlademirok03@gmail.com';navigator.clipboard?.writeText('damlademirok03@gmail.com').then(()=>$('posta').textContent='damlademirok03@gmail.com, copied').catch(()=>{})};
+
+/* ================= SAYFALAR ================= */
+function yol(){const h=location.hash.slice(1),a=ALB.find(x=>x.id===h);let gor=a?'album':{ceramics:'seramik',photography:'fotograf'}[h]||'giris';evde=gor==='giris';
+  document.body.classList.toggle('evde',evde);
+  document.querySelectorAll('main').forEach(m=>m.classList.toggle('on',m.id==='v-'+gor));
+  const ust=a?a.ust:{seramik:'ceramics',fotograf:'photography'}[gor]||'home';
+  document.querySelectorAll('nav a').forEach(x=>x.hash.slice(1)===ust?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+  if(evde){boya('#000','#f3eef0');uyan()}
+  if(gor==='seramik')boya('#b4b4b1','#101010');
+  if(gor==='fotograf')on.ac(onYer);
+  if(a){acik=a;$('albad').textContent=a.ad;$('geri').href='#'+a.ust;$('geri').textContent='← '+a.ust;tum.kur(a.f);tum.ac(bas);if(!a.kapak)onYer=foto.indexOf(a)*ON+Math.min(bas,ON-1)}
+  bas=0;scrollTo(0,h==='about'?$('hak').offsetTop:0)}
+addEventListener('hashchange',yol);yol();
+}</script>
+</body></html>
